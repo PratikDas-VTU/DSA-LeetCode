@@ -6,31 +6,40 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **74** | 61 | 11 | 2 |
+| **90** | 70 | 18 | 2 |
 
 | # | Problem | Difficulty | Language | Runtime | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | java | 46 ms | [Code](./0001-two-sum/0001-two-sum.java) |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | java | 1 ms | [Code](./0007-reverse-integer/0007-reverse-integer.java) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | java | 5 ms | [Code](./0009-palindrome-number/0009-palindrome-number.java) |
+| 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | python3 | 0 ms | [Code](./0020-valid-parentheses/0020-valid-parentheses.py) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | java | 1 ms | [Code](./0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | java | 0 ms | [Code](./0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java) |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | java | 0 ms | [Code](./0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.java) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | java | 0 ms | [Code](./0035-search-insert-position/0035-search-insert-position.java) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | java | 0 ms | [Code](./0048-rotate-image/0048-rotate-image.java) |
+| 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | java | 0 ms | [Code](./0050-powx-n/0050-powx-n.java) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | java | 0 ms | [Code](./0066-plus-one/0066-plus-one.java) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | java | 2 ms | [Code](./0069-sqrtx/0069-sqrtx.java) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | java | 1 ms | [Code](./0136-single-number/0136-single-number.java) |
+| 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | java | 6 ms | [Code](./0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java) |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | java | 4 ms | [Code](./0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.java) |
 | 162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Medium | java | 0 ms | [Code](./0162-find-peak-element/0162-find-peak-element.java) |
 | 167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | java | 2 ms | [Code](./0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java) |
 | 168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | java | 0 ms | [Code](./0168-excel-sheet-column-title/0168-excel-sheet-column-title.java) |
+| 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | java | 2 ms | [Code](./0169-majority-element/0169-majority-element.java) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | java | 6 ms | [Code](./0189-rotate-array/0189-rotate-array.java) |
+| 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | java | 1 ms | [Code](./0199-binary-tree-right-side-view/0199-binary-tree-right-side-view.java) |
 | 204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | java | 125 ms | [Code](./0204-count-primes/0204-count-primes.java) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | java | 25 ms | [Code](./0217-contains-duplicate/0217-contains-duplicate.java) |
+| 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | java | 30 ms | [Code](./0219-contains-duplicate-ii/0219-contains-duplicate-ii.java) |
+| 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | java | 1 ms | [Code](./0231-power-of-two/0231-power-of-two.java) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | java | 2 ms | [Code](./0258-add-digits/0258-add-digits.java) |
+| 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | java | 1 ms | [Code](./0268-missing-number/0268-missing-number.java) |
 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | java | 13 ms | [Code](./0278-first-bad-version/0278-first-bad-version.java) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | java | 2 ms | [Code](./0283-move-zeroes/0283-move-zeroes.java) |
+| 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | java | 6 ms | [Code](./0287-find-the-duplicate-number/0287-find-the-duplicate-number.java) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | java | 1 ms | [Code](./0344-reverse-string/0344-reverse-string.java) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | java | 4 ms | [Code](./0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java) |
 | 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | java | 6 ms | [Code](./0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java) |
@@ -40,8 +49,11 @@ DSA LeetCode Solutions
 | 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Easy | java | 1 ms | [Code](./0389-find-the-difference/0389-find-the-difference.java) |
 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard | java | 2 ms | [Code](./0410-split-array-largest-sum/0410-split-array-largest-sum.java) |
 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | Easy | java | 2 ms | [Code](./0441-arranging-coins/0441-arranging-coins.java) |
+| 442 | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Medium | java | 6 ms | [Code](./0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.java) |
+| 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | java | 6 ms | [Code](./0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.java) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | java | 2 ms | [Code](./0485-max-consecutive-ones/0485-max-consecutive-ones.java) |
 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | java | 2089 ms | [Code](./0507-perfect-number/0507-perfect-number.java) |
+| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | java | 0 ms | [Code](./0509-fibonacci-number/0509-fibonacci-number.java) |
 | 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | java | 0 ms | [Code](./0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java) |
 | 566 | [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/) | Easy | java | 2 ms | [Code](./0566-reshape-the-matrix/0566-reshape-the-matrix.java) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | java | 0 ms | [Code](./0704-binary-search/0704-binary-search.java) |
@@ -50,6 +62,7 @@ DSA LeetCode Solutions
 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | Easy | java | 1 ms | [Code](./0832-flipping-an-image/0832-flipping-an-image.java) |
 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | Medium | java | 0 ms | [Code](./0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.java) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | java | 0 ms | [Code](./0867-transpose-matrix/0867-transpose-matrix.java) |
+| 946 | [Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | Medium | java | 2 ms | [Code](./0946-validate-stack-sequences/0946-validate-stack-sequences.java) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | java | 557 ms | [Code](./0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java) |
 | 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | Easy | java | 2 ms | [Code](./0989-add-to-array-form-of-integer/0989-add-to-array-form-of-integer.java) |
 | 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | Easy | java | 3 ms | [Code](./1051-height-checker/1051-height-checker.java) |
@@ -75,13 +88,16 @@ DSA LeetCode Solutions
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | java | 0 ms | [Code](./1732-find-the-highest-altitude/1732-find-the-highest-altitude.java) |
 | 1748 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements/) | Easy | java | 0 ms | [Code](./1748-sum-of-unique-elements/1748-sum-of-unique-elements.java) |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Easy | java | 2 ms | [Code](./1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.java) |
+| 1859 | [Sorting the Sentence](https://leetcode.com/problems/sorting-the-sentence/) | Easy | java | 0 ms | [Code](./1859-sorting-the-sentence/1859-sorting-the-sentence.java) |
 | 1886 | [Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/) | Easy | java | 0 ms | [Code](./1886-determine-whether-matrix-can-be-obtained-by-rotation/1886-determine-whether-matrix-can-be-obtained-by-rotation.java) |
 | 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | java | 1 ms | [Code](./1920-build-array-from-permutation/1920-build-array-from-permutation.java) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | java | 1 ms | [Code](./1929-concatenation-of-array/1929-concatenation-of-array.java) |
 | 2119 | [A Number After a Double Reversal](https://leetcode.com/problems/a-number-after-a-double-reversal/) | Easy | java | 0 ms | [Code](./2119-a-number-after-a-double-reversal/2119-a-number-after-a-double-reversal.java) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | java | 0 ms | [Code](./2235-add-two-integers/2235-add-two-integers.java) |
 | 2278 | [Percentage of Letter in String](https://leetcode.com/problems/percentage-of-letter-in-string/) | Easy | java | 0 ms | [Code](./2278-percentage-of-letter-in-string/2278-percentage-of-letter-in-string.java) |
-| 2299 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii/) | Easy | java | 1 ms | [Code](./2299-strong-password-checker-ii/2299-strong-password-checker-ii.java) |
+| 2299 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii/) | Easy | python3 | 0 ms | [Code](./2299-strong-password-checker-ii/2299-strong-password-checker-ii.py) |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | java | 91 ms | [Code](./3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java) |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | java | 1 ms | [Code](./3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java) |
 | 3978 | [Unique Middle Element](https://leetcode.com/problems/unique-middle-element/) | Easy | java | 1 ms | [Code](./3978-unique-middle-element/3978-unique-middle-element.java) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | Easy | java | 5 ms | [Code](./4097-minimum-value-of-merged-integers/4097-minimum-value-of-merged-integers.java) |
 <!-- GITOLEETSYNC:END -->
