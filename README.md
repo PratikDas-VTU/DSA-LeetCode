@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **91** | 71 | 18 | 2 |
+| **92** | 71 | 18 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -18,6 +18,7 @@ DSA LeetCode Solutions
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | java | 0 ms | 43.2 MB | [Code](./0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java) |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | java | 0 ms | 47.5 MB | [Code](./0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.java) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | java | 0 ms | 43.9 MB | [Code](./0035-search-insert-position/0035-search-insert-position.java) |
+| 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | java | 2 ms | 85 MB | [Code](./0041-first-missing-positive/0041-first-missing-positive.java) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | java | 0 ms | 43.3 MB | [Code](./0048-rotate-image/0048-rotate-image.java) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | java | 0 ms | 47.9 MB | [Code](./0050-powx-n/0050-powx-n.java) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | java | 0 ms | 42.9 MB | [Code](./0066-plus-one/0066-plus-one.java) |
