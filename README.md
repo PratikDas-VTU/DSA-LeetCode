@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **92** | 71 | 18 | 3 |
+| **93** | 72 | 18 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -36,6 +36,7 @@ DSA LeetCode Solutions
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | java | 25 ms | 80.9 MB | [Code](./0217-contains-duplicate/0217-contains-duplicate.java) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | java | 30 ms | 124.5 MB | [Code](./0219-contains-duplicate-ii/0219-contains-duplicate-ii.java) |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | java | 1 ms | 42.2 MB | [Code](./0231-power-of-two/0231-power-of-two.java) |
+| 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | java | 4 ms | 43.6 MB | [Code](./0242-valid-anagram/0242-valid-anagram.java) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | java | 2 ms | 42 MB | [Code](./0258-add-digits/0258-add-digits.java) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | java | 1 ms | 46.8 MB | [Code](./0268-missing-number/0268-missing-number.java) |
 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | java | 13 ms | 41.7 MB | [Code](./0278-first-bad-version/0278-first-bad-version.java) |
