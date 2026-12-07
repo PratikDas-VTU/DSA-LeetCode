@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **93** | 72 | 18 | 3 |
+| **94** | 73 | 18 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -65,6 +65,7 @@ DSA LeetCode Solutions
 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | Easy | java | 1 ms | 45.1 MB | [Code](./0832-flipping-an-image/0832-flipping-an-image.java) |
 | 852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/) | Medium | java | 0 ms | 80.1 MB | [Code](./0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.java) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | java | 0 ms | 46.3 MB | [Code](./0867-transpose-matrix/0867-transpose-matrix.java) |
+| 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Easy | java | 1 ms | 46.1 MB | [Code](./0905-sort-array-by-parity/0905-sort-array-by-parity.java) |
 | 946 | [Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/) | Medium | java | 2 ms | 45.8 MB | [Code](./0946-validate-stack-sequences/0946-validate-stack-sequences.java) |
 | 977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | Easy | java | 557 ms | 47.2 MB | [Code](./0977-squares-of-a-sorted-array/0977-squares-of-a-sorted-array.java) |
 | 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | Easy | java | 2 ms | 47.3 MB | [Code](./0989-add-to-array-form-of-integer/0989-add-to-array-form-of-integer.java) |
