@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **95** | 74 | 18 | 3 |
+| **96** | 75 | 18 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -79,6 +79,7 @@ DSA LeetCode Solutions
 | 1346 | [Check If N and Its Double Exist](https://leetcode.com/problems/check-if-n-and-its-double-exist/) | Easy | java | 0 ms | 44.2 MB | [Code](./1346-check-if-n-and-its-double-exist/1346-check-if-n-and-its-double-exist.java) |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/) | Easy | java | 0 ms | 46.7 MB | [Code](./1351-count-negative-numbers-in-a-sorted-matrix/1351-count-negative-numbers-in-a-sorted-matrix.java) |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | Easy | java | 8 ms | 45.3 MB | [Code](./1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.java) |
+| 1380 | [Lucky Numbers in a Matrix](https://leetcode.com/problems/lucky-numbers-in-a-matrix/) | Easy | java | 2 ms | 46.6 MB | [Code](./1380-lucky-numbers-in-a-matrix/1380-lucky-numbers-in-a-matrix.java) |
 | 1385 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | java | 2 ms | 45.8 MB | [Code](./1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java) |
 | 1389 | [Create Target Array in the Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order/) | Easy | java | 0 ms | 42.8 MB | [Code](./1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.java) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | java | 1 ms | 44 MB | [Code](./1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.java) |
