@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **97** | 75 | 19 | 3 |
+| **98** | 76 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -93,6 +93,7 @@ DSA LeetCode Solutions
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | java | 0 ms | 44.8 MB | [Code](./1672-richest-customer-wealth/1672-richest-customer-wealth.java) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | java | 0 ms | 43 MB | [Code](./1732-find-the-highest-altitude/1732-find-the-highest-altitude.java) |
 | 1748 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements/) | Easy | java | 0 ms | 42.5 MB | [Code](./1748-sum-of-unique-elements/1748-sum-of-unique-elements.java) |
+| 1790 | [Check if One String Swap Can Make Strings Equal](https://leetcode.com/problems/check-if-one-string-swap-can-make-strings-equal/) | Easy | java | 0 ms | 42.4 MB | [Code](./1790-check-if-one-string-swap-can-make-strings-equal/1790-check-if-one-string-swap-can-make-strings-equal.java) |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Easy | java | 2 ms | 42.4 MB | [Code](./1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.java) |
 | 1859 | [Sorting the Sentence](https://leetcode.com/problems/sorting-the-sentence/) | Easy | java | 0 ms | 42 MB | [Code](./1859-sorting-the-sentence/1859-sorting-the-sentence.java) |
 | 1886 | [Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/) | Easy | java | 0 ms | 43.2 MB | [Code](./1886-determine-whether-matrix-can-be-obtained-by-rotation/1886-determine-whether-matrix-can-be-obtained-by-rotation.java) |
