@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **96** | 75 | 18 | 3 |
+| **97** | 75 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -100,6 +100,7 @@ DSA LeetCode Solutions
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | java | 1 ms | 47 MB | [Code](./1929-concatenation-of-array/1929-concatenation-of-array.java) |
 | 2119 | [A Number After a Double Reversal](https://leetcode.com/problems/a-number-after-a-double-reversal/) | Easy | java | 0 ms | 41.7 MB | [Code](./2119-a-number-after-a-double-reversal/2119-a-number-after-a-double-reversal.java) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | java | 0 ms | 41.8 MB | [Code](./2235-add-two-integers/2235-add-two-integers.java) |
+| 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | java | 4 ms | 92.5 MB | [Code](./2256-minimum-average-difference/2256-minimum-average-difference.java) |
 | 2278 | [Percentage of Letter in String](https://leetcode.com/problems/percentage-of-letter-in-string/) | Easy | java | 0 ms | 42.2 MB | [Code](./2278-percentage-of-letter-in-string/2278-percentage-of-letter-in-string.java) |
 | 2299 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii/) | Easy | python3 | 0 ms | 19.3 MB | [Code](./2299-strong-password-checker-ii/2299-strong-password-checker-ii.py) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | java | 91 ms | 47.7 MB | [Code](./3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java) |
