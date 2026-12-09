@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **103** | 81 | 19 | 3 |
+| **104** | 82 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -96,6 +96,7 @@ DSA LeetCode Solutions
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | java | 1 ms | 46 MB | [Code](./1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.java) |
 | 1608 | [Special Array With X Elements Greater Than or Equal X](https://leetcode.com/problems/special-array-with-x-elements-greater-than-or-equal-x/) | Easy | java | 0 ms | 42.7 MB | [Code](./1608-special-array-with-x-elements-greater-than-or-equal-x/1608-special-array-with-x-elements-greater-than-or-equal-x.java) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | java | 0 ms | 44.8 MB | [Code](./1672-richest-customer-wealth/1672-richest-customer-wealth.java) |
+| 1678 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation/) | Easy | java | 1 ms | 42.3 MB | [Code](./1678-goal-parser-interpretation/1678-goal-parser-interpretation.java) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | java | 0 ms | 43 MB | [Code](./1732-find-the-highest-altitude/1732-find-the-highest-altitude.java) |
 | 1748 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements/) | Easy | java | 0 ms | 42.5 MB | [Code](./1748-sum-of-unique-elements/1748-sum-of-unique-elements.java) |
 | 1790 | [Check if One String Swap Can Make Strings Equal](https://leetcode.com/problems/check-if-one-string-swap-can-make-strings-equal/) | Easy | java | 0 ms | 42.4 MB | [Code](./1790-check-if-one-string-swap-can-make-strings-equal/1790-check-if-one-string-swap-can-make-strings-equal.java) |
