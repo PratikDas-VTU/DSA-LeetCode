@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **102** | 80 | 19 | 3 |
+| **103** | 81 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -92,6 +92,7 @@ DSA LeetCode Solutions
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | java | 0 ms | 44 MB | [Code](./1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.java) |
 | 1486 | [XOR Operation in an Array](https://leetcode.com/problems/xor-operation-in-an-array/) | Easy | java | 0 ms | 41.7 MB | [Code](./1486-xor-operation-in-an-array/1486-xor-operation-in-an-array.java) |
 | 1512 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/) | Easy | java | 2 ms | 42.4 MB | [Code](./1512-number-of-good-pairs/1512-number-of-good-pairs.java) |
+| 1528 | [Shuffle String](https://leetcode.com/problems/shuffle-string/) | Easy | java | 2 ms | 44.7 MB | [Code](./1528-shuffle-string/1528-shuffle-string.java) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | java | 1 ms | 46 MB | [Code](./1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.java) |
 | 1608 | [Special Array With X Elements Greater Than or Equal X](https://leetcode.com/problems/special-array-with-x-elements-greater-than-or-equal-x/) | Easy | java | 0 ms | 42.7 MB | [Code](./1608-special-array-with-x-elements-greater-than-or-equal-x/1608-special-array-with-x-elements-greater-than-or-equal-x.java) |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | java | 0 ms | 44.8 MB | [Code](./1672-richest-customer-wealth/1672-richest-customer-wealth.java) |
