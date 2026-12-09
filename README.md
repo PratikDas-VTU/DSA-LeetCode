@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **101** | 79 | 19 | 3 |
+| **102** | 80 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -75,6 +75,7 @@ DSA LeetCode Solutions
 | 989 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer/) | Easy | java | 2 ms | 47.3 MB | [Code](./0989-add-to-array-form-of-integer/0989-add-to-array-form-of-integer.java) |
 | 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | Easy | java | 3 ms | 42.5 MB | [Code](./1051-height-checker/1051-height-checker.java) |
 | 1095 | [Find in Mountain Array](https://leetcode.com/problems/find-in-mountain-array/) | Hard | java | 0 ms | 45.9 MB | [Code](./1095-find-in-mountain-array/1095-find-in-mountain-array.java) |
+| 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | java | 0 ms | 41.9 MB | [Code](./1108-defanging-an-ip-address/1108-defanging-an-ip-address.java) |
 | 1252 | [Cells with Odd Values in a Matrix](https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/) | Easy | java | 2 ms | 43.2 MB | [Code](./1252-cells-with-odd-values-in-a-matrix/1252-cells-with-odd-values-in-a-matrix.java) |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | python3 | 0 ms | 19.1 MB | [Code](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/1281-subtract-the-product-and-sum-of-digits-of-an-integer.py) |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | java | 2 ms | 44.5 MB | [Code](./1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.java) |
