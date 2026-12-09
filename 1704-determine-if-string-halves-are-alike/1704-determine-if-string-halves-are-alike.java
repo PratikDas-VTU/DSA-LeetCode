@@ -1,21 +1,19 @@
 class Solution {
     public boolean halvesAreAlike(String s) {
-        int leftCount = 0;
-
-        for(int i = 0;i<s.length()/2;i++){
-            char ch = s.toLowerCase().charAt(i);
-            if(ch == 'a' ||ch == 'e' ||ch == 'i' ||ch == 'o' ||ch == 'u'){
-                leftCount++;
+        int mid = s.length() / 2;
+        int count = 0;
+        for (int i = 0; i < mid; i++) {
+            if (isVowel(s.charAt(i))) {
+                count++;
+            }
+            if (isVowel(s.charAt(i + mid))) {
+                count--;
             }
         }
-        int rightCount = 0;
-
-        for(int i = s.length()/2;i<s.length();i++){
-            char ch = s.toLowerCase().charAt(i);
-            if(ch == 'a' ||ch == 'e' ||ch == 'i' ||ch == 'o' ||ch == 'u'){
-                rightCount++;
-            }
-        }
-        return leftCount == rightCount;
+        return count == 0;
+    }
+    private boolean isVowel(char c) {
+        return c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u' ||
+               c == 'A' || c == 'E' || c == 'I' || c == 'O' || c == 'U';
     }
 }
