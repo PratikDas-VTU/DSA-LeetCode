@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **100** | 78 | 19 | 3 |
+| **101** | 79 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -33,6 +33,7 @@ DSA LeetCode Solutions
 | 168 | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | Easy | java | 0 ms | 41.9 MB | [Code](./0168-excel-sheet-column-title/0168-excel-sheet-column-title.java) |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | java | 2 ms | 62.5 MB | [Code](./0169-majority-element/0169-majority-element.java) |
 | 189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | java | 6 ms | 271.3 MB | [Code](./0189-rotate-array/0189-rotate-array.java) |
+| 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | java | 1 ms | 41.8 MB | [Code](./0191-number-of-1-bits/0191-number-of-1-bits.java) |
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | java | 1 ms | 43.4 MB | [Code](./0199-binary-tree-right-side-view/0199-binary-tree-right-side-view.java) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | java | 1 ms | 42 MB | [Code](./0202-happy-number/0202-happy-number.java) |
 | 204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | java | 125 ms | 50.7 MB | [Code](./0204-count-primes/0204-count-primes.java) |
