@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **105** | 83 | 19 | 3 |
+| **106** | 84 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -64,6 +64,7 @@ DSA LeetCode Solutions
 | 566 | [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/) | Easy | java | 2 ms | 47.3 MB | [Code](./0566-reshape-the-matrix/0566-reshape-the-matrix.java) |
 | 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Easy | java | 3 ms | 47.2 MB | [Code](./0645-set-mismatch/0645-set-mismatch.java) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | java | 0 ms | 47.7 MB | [Code](./0704-binary-search/0704-binary-search.java) |
+| 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | java | 0 ms | 41.9 MB | [Code](./0709-to-lower-case/0709-to-lower-case.java) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | java | 1 ms | 47 MB | [Code](./0724-find-pivot-index/0724-find-pivot-index.java) |
 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Easy | java | 0 ms | 45.7 MB | [Code](./0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.java) |
 | 832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | Easy | java | 1 ms | 45.1 MB | [Code](./0832-flipping-an-image/0832-flipping-an-image.java) |
