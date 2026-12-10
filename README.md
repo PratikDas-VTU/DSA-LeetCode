@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **108** | 86 | 19 | 3 |
+| **109** | 87 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -109,6 +109,7 @@ DSA LeetCode Solutions
 | 1886 | [Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/) | Easy | java | 0 ms | 43.2 MB | [Code](./1886-determine-whether-matrix-can-be-obtained-by-rotation/1886-determine-whether-matrix-can-be-obtained-by-rotation.java) |
 | 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | java | 1 ms | 47 MB | [Code](./1920-build-array-from-permutation/1920-build-array-from-permutation.java) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | java | 1 ms | 47 MB | [Code](./1929-concatenation-of-array/1929-concatenation-of-array.java) |
+| 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Easy | java | 1 ms | 42.8 MB | [Code](./1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.java) |
 | 2119 | [A Number After a Double Reversal](https://leetcode.com/problems/a-number-after-a-double-reversal/) | Easy | java | 0 ms | 41.7 MB | [Code](./2119-a-number-after-a-double-reversal/2119-a-number-after-a-double-reversal.java) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | java | 0 ms | 41.8 MB | [Code](./2235-add-two-integers/2235-add-two-integers.java) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | java | 4 ms | 92.5 MB | [Code](./2256-minimum-average-difference/2256-minimum-average-difference.java) |
