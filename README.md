@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **110** | 88 | 19 | 3 |
+| **111** | 89 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -61,6 +61,7 @@ DSA LeetCode Solutions
 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | java | 2089 ms | 42.4 MB | [Code](./0507-perfect-number/0507-perfect-number.java) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | java | 0 ms | 41.6 MB | [Code](./0509-fibonacci-number/0509-fibonacci-number.java) |
 | 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | java | 0 ms | 52.5 MB | [Code](./0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java) |
+| 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | java | 8 ms | 46.4 MB | [Code](./0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java) |
 | 566 | [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/) | Easy | java | 2 ms | 47.3 MB | [Code](./0566-reshape-the-matrix/0566-reshape-the-matrix.java) |
 | 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Easy | java | 3 ms | 47.2 MB | [Code](./0645-set-mismatch/0645-set-mismatch.java) |
 | 657 | [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) | Easy | java | 6 ms | 44.9 MB | [Code](./0657-robot-return-to-origin/0657-robot-return-to-origin.java) |
