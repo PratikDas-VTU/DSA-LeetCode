@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **109** | 87 | 19 | 3 |
+| **110** | 88 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -63,6 +63,7 @@ DSA LeetCode Solutions
 | 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | java | 0 ms | 52.5 MB | [Code](./0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java) |
 | 566 | [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/) | Easy | java | 2 ms | 47.3 MB | [Code](./0566-reshape-the-matrix/0566-reshape-the-matrix.java) |
 | 645 | [Set Mismatch](https://leetcode.com/problems/set-mismatch/) | Easy | java | 3 ms | 47.2 MB | [Code](./0645-set-mismatch/0645-set-mismatch.java) |
+| 657 | [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) | Easy | java | 6 ms | 44.9 MB | [Code](./0657-robot-return-to-origin/0657-robot-return-to-origin.java) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | java | 0 ms | 47.7 MB | [Code](./0704-binary-search/0704-binary-search.java) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | java | 0 ms | 41.4 MB | [Code](./0709-to-lower-case/0709-to-lower-case.java) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | java | 1 ms | 47 MB | [Code](./0724-find-pivot-index/0724-find-pivot-index.java) |
