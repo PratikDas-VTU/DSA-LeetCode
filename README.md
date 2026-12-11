@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **111** | 89 | 19 | 3 |
+| **112** | 90 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -15,6 +15,7 @@ DSA LeetCode Solutions
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | java | 5 ms | 46.2 MB | [Code](./0009-palindrome-number/0009-palindrome-number.java) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | python3 | 0 ms | 19.3 MB | [Code](./0020-valid-parentheses/0020-valid-parentheses.py) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | java | 1 ms | 45.8 MB | [Code](./0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) |
+| 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | java | 0 ms | 42.5 MB | [Code](./0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | java | 0 ms | 43.2 MB | [Code](./0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java) |
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | Medium | java | 0 ms | 47.5 MB | [Code](./0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.java) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | java | 0 ms | 43.9 MB | [Code](./0035-search-insert-position/0035-search-insert-position.java) |
