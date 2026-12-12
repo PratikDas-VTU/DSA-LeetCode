@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **116** | 94 | 19 | 3 |
+| **117** | 95 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -109,6 +109,7 @@ DSA LeetCode Solutions
 | 1704 | [Determine if String Halves Are Alike](https://leetcode.com/problems/determine-if-string-halves-are-alike/) | Easy | java | 3 ms | 42.2 MB | [Code](./1704-determine-if-string-halves-are-alike/1704-determine-if-string-halves-are-alike.java) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | java | 0 ms | 43 MB | [Code](./1732-find-the-highest-altitude/1732-find-the-highest-altitude.java) |
 | 1748 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements/) | Easy | java | 0 ms | 42.5 MB | [Code](./1748-sum-of-unique-elements/1748-sum-of-unique-elements.java) |
+| 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | java | 1 ms | 42.5 MB | [Code](./1768-merge-strings-alternately/1768-merge-strings-alternately.java) |
 | 1790 | [Check if One String Swap Can Make Strings Equal](https://leetcode.com/problems/check-if-one-string-swap-can-make-strings-equal/) | Easy | java | 0 ms | 42.4 MB | [Code](./1790-check-if-one-string-swap-can-make-strings-equal/1790-check-if-one-string-swap-can-make-strings-equal.java) |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Easy | java | 2 ms | 42.4 MB | [Code](./1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.java) |
 | 1859 | [Sorting the Sentence](https://leetcode.com/problems/sorting-the-sentence/) | Easy | java | 0 ms | 42 MB | [Code](./1859-sorting-the-sentence/1859-sorting-the-sentence.java) |
