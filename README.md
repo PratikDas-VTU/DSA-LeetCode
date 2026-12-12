@@ -14,7 +14,7 @@ DSA LeetCode Solutions
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | java | 1 ms | 42.6 MB | [Code](./0007-reverse-integer/0007-reverse-integer.java) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | java | 5 ms | 46.2 MB | [Code](./0009-palindrome-number/0009-palindrome-number.java) |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | java | 6 ms | 46.3 MB | [Code](./0013-roman-to-integer/0013-roman-to-integer.java) |
-| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | java | 1 ms | 42.7 MB | [Code](./0014-longest-common-prefix/0014-longest-common-prefix.java) |
+| 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | java | 1 ms | 42.4 MB | [Code](./0014-longest-common-prefix/0014-longest-common-prefix.java) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | python3 | 0 ms | 19.3 MB | [Code](./0020-valid-parentheses/0020-valid-parentheses.py) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | java | 1 ms | 45.8 MB | [Code](./0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | java | 0 ms | 42.5 MB | [Code](./0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) |
