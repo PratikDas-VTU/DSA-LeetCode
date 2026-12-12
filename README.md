@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **115** | 93 | 19 | 3 |
+| **116** | 94 | 19 | 3 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -116,6 +116,7 @@ DSA LeetCode Solutions
 | 1920 | [Build Array from Permutation](https://leetcode.com/problems/build-array-from-permutation/) | Easy | java | 1 ms | 47 MB | [Code](./1920-build-array-from-permutation/1920-build-array-from-permutation.java) |
 | 1929 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/) | Easy | java | 1 ms | 47 MB | [Code](./1929-concatenation-of-array/1929-concatenation-of-array.java) |
 | 1967 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/) | Easy | java | 1 ms | 42.8 MB | [Code](./1967-number-of-strings-that-appear-as-substrings-in-word/1967-number-of-strings-that-appear-as-substrings-in-word.java) |
+| 2000 | [Reverse Prefix of Word](https://leetcode.com/problems/reverse-prefix-of-word/) | Easy | java | 1 ms | 42.5 MB | [Code](./2000-reverse-prefix-of-word/2000-reverse-prefix-of-word.java) |
 | 2119 | [A Number After a Double Reversal](https://leetcode.com/problems/a-number-after-a-double-reversal/) | Easy | java | 0 ms | 41.7 MB | [Code](./2119-a-number-after-a-double-reversal/2119-a-number-after-a-double-reversal.java) |
 | 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | java | 0 ms | 41.8 MB | [Code](./2235-add-two-integers/2235-add-two-integers.java) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | java | 4 ms | 92.5 MB | [Code](./2256-minimum-average-difference/2256-minimum-average-difference.java) |
