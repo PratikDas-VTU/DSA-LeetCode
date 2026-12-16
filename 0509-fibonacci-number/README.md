@@ -8,7 +8,7 @@
 
 | Language | Runtime | Memory | Testcases | Solved | Submission |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| Java | 8 ms (Beats 39.92%) | 41.4 MB (Beats 81.30%) | 31/31 | 2026-12-16 | [View](https://leetcode.com/submissions/detail/2218566190/) |
+| Java | 0 ms (Beats 100.00%) | 41.6 MB (Beats 50.24%) | 31/31 | 2026-12-04 | [View](https://leetcode.com/submissions/detail/2209528184/) |
 
 ---
 

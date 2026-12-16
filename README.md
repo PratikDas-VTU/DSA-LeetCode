@@ -63,7 +63,7 @@ DSA LeetCode Solutions
 | 448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | java | 6 ms | 66.4 MB | [Code](./0448-find-all-numbers-disappeared-in-an-array/0448-find-all-numbers-disappeared-in-an-array.java) |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | java | 2 ms | 51.9 MB | [Code](./0485-max-consecutive-ones/0485-max-consecutive-ones.java) |
 | 507 | [Perfect Number](https://leetcode.com/problems/perfect-number/) | Easy | java | 2089 ms | 42.4 MB | [Code](./0507-perfect-number/0507-perfect-number.java) |
-| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | java | 8 ms | 41.4 MB | [Code](./0509-fibonacci-number/0509-fibonacci-number.java) |
+| 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | java | 0 ms | 41.6 MB | [Code](./0509-fibonacci-number/0509-fibonacci-number.java) |
 | 540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array/) | Medium | java | 0 ms | 52.5 MB | [Code](./0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java) |
 | 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii/) | Easy | java | 8 ms | 46.4 MB | [Code](./0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.java) |
 | 566 | [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix/) | Easy | java | 2 ms | 47.3 MB | [Code](./0566-reshape-the-matrix/0566-reshape-the-matrix.java) |
