@@ -1,7 +1,14 @@
 # [509. Fibonacci Number](https://leetcode.com/problems/fibonacci-number/)
 
 **Difficulty:** Easy  
+**Acceptance Rate:** 74.9%  
 **Topics:** `Math` · `Dynamic Programming` · `Recursion` · `Memoization`
+
+### Solution Performance
+
+| Language | Runtime | Memory | Testcases | Solved | Submission |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Java | 8 ms (Beats 39.92%) | 41.4 MB (Beats 81.30%) | 31/31 | 2026-12-16 | [View](https://leetcode.com/submissions/detail/2218566190/) |
 
 ---
 
@@ -41,3 +48,11 @@ Explanation: F(4) = F(3) + F(2) = 2 + 1 = 3.
 **Constraints:**
 
 - `0 <= n <= 30`
+
+### Similar Problems
+
+- [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) (Easy)
+- [Split Array into Fibonacci Sequence](https://leetcode.com/problems/split-array-into-fibonacci-sequence/) (Medium)
+- [Length of Longest Fibonacci Subsequence](https://leetcode.com/problems/length-of-longest-fibonacci-subsequence/) (Medium)
+- [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) (Easy)
+- [Three Fibonacci Sum](https://leetcode.com/problems/three-fibonacci-sum/) (Easy)
