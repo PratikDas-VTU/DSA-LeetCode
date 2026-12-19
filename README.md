@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **121** | 98 | 19 | 4 |
+| **122** | 98 | 20 | 4 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -23,6 +23,7 @@ DSA LeetCode Solutions
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | java | 0 ms | 43.9 MB | [Code](./0035-search-insert-position/0035-search-insert-position.java) |
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | Hard | java | 2 ms | 85 MB | [Code](./0041-first-missing-positive/0041-first-missing-positive.java) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | java | 0 ms | 43.3 MB | [Code](./0048-rotate-image/0048-rotate-image.java) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | java | 7 ms | 49.1 MB | [Code](./0049-group-anagrams/0049-group-anagrams.java) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | java | 0 ms | 47.9 MB | [Code](./0050-powx-n/0050-powx-n.java) |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | java | 0 ms | 42.4 MB | [Code](./0058-length-of-last-word/0058-length-of-last-word.java) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | java | 0 ms | 42.9 MB | [Code](./0066-plus-one/0066-plus-one.java) |
