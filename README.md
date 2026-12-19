@@ -10,7 +10,7 @@ DSA LeetCode Solutions
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | java | 46 ms | 46.3 MB | [Code](./0001-two-sum/0001-two-sum.java) |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | java | 2 ms | 46.6 MB | [Code](./0001-two-sum/0001-two-sum.java) |
 | 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | java | 1 ms | 42.6 MB | [Code](./0007-reverse-integer/0007-reverse-integer.java) |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | java | 5 ms | 46.2 MB | [Code](./0009-palindrome-number/0009-palindrome-number.java) |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | java | 6 ms | 46.3 MB | [Code](./0013-roman-to-integer/0013-roman-to-integer.java) |
