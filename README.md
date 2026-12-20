@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **124** | 99 | 21 | 4 |
+| **125** | 100 | 21 | 4 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -134,4 +134,5 @@ DSA LeetCode Solutions
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | java | 1 ms | 42.6 MB | [Code](./3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java) |
 | 3978 | [Unique Middle Element](https://leetcode.com/problems/unique-middle-element/) | Easy | java | 1 ms | 46.2 MB | [Code](./3978-unique-middle-element/3978-unique-middle-element.java) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | Easy | java | 5 ms | 45.9 MB | [Code](./4097-minimum-value-of-merged-integers/4097-minimum-value-of-merged-integers.java) |
+| 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score/) | Easy | java | 2 ms | 45.8 MB | [Code](./4148-total-character-score/4148-total-character-score.java) |
 <!-- GITOLEETSYNC:END -->
