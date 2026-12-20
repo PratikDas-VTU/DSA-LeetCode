@@ -1,7 +1,14 @@
 # [169. Majority Element](https://leetcode.com/problems/majority-element/)
 
 **Difficulty:** Easy  
+**Acceptance Rate:** 66.6%  
 **Topics:** `Array` · `Hash Table` · `Divide and Conquer` · `Sorting` · `Counting` · `Boyer–Moore Majority Vote Algorithm`
+
+### Solution Performance
+
+| Language | Runtime | Memory | Testcases | Solved | Submission |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Java | 23 ms (Beats 6.22%) | 55.6 MB (Beats 76.14%) | 59/59 | 2026-12-20 | [View](https://leetcode.com/submissions/detail/2221102369/) |
 
 ---
 
@@ -33,3 +40,11 @@ Output: 2
 - The input is generated such that a majority element will exist in the array.
 
 **Follow-up:** Could you solve the problem in linear time and in `O(1)` space?
+
+### Similar Problems
+
+- [Majority Element II](https://leetcode.com/problems/majority-element-ii/) (Medium)
+- [Check If a Number Is Majority Element in a Sorted Array](https://leetcode.com/problems/check-if-a-number-is-majority-element-in-a-sorted-array/) (Easy)
+- [Most Frequent Even Element](https://leetcode.com/problems/most-frequent-even-element/) (Easy)
+- [Minimum Index of a Valid Split](https://leetcode.com/problems/minimum-index-of-a-valid-split/) (Medium)
+- [Minimum Operations to Exceed Threshold Value I](https://leetcode.com/problems/minimum-operations-to-exceed-threshold-value-i/) (Easy)
