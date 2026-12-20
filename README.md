@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **127** | 100 | 23 | 4 |
+| **128** | 100 | 24 | 4 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -55,6 +55,7 @@ DSA LeetCode Solutions
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | java | 6 ms | 82.3 MB | [Code](./0287-find-the-duplicate-number/0287-find-the-duplicate-number.java) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | java | 24 ms | 45.4 MB | [Code](./0326-power-of-three/0326-power-of-three.java) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | java | 1 ms | 47.6 MB | [Code](./0344-reverse-string/0344-reverse-string.java) |
+| 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | java | 17 ms | 47.2 MB | [Code](./0347-top-k-frequent-elements/0347-top-k-frequent-elements.java) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | java | 4 ms | 44 MB | [Code](./0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java) |
 | 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | java | 6 ms | 44.2 MB | [Code](./0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java) |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | java | 0 ms | 41.7 MB | [Code](./0367-valid-perfect-square/0367-valid-perfect-square.java) |
