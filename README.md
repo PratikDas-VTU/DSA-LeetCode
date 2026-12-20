@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **126** | 100 | 22 | 4 |
+| **127** | 100 | 23 | 4 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -29,6 +29,7 @@ DSA LeetCode Solutions
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | java | 0 ms | 42.4 MB | [Code](./0058-length-of-last-word/0058-length-of-last-word.java) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | java | 0 ms | 42.9 MB | [Code](./0066-plus-one/0066-plus-one.java) |
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | java | 2 ms | 42.5 MB | [Code](./0069-sqrtx/0069-sqrtx.java) |
+| 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | java | 3 ms | 43 MB | [Code](./0075-sort-colors/0075-sort-colors.java) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | java | 4 ms | 43.9 MB | [Code](./0125-valid-palindrome/0125-valid-palindrome.java) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | java | 1 ms | 46.5 MB | [Code](./0136-single-number/0136-single-number.java) |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | java | 6 ms | 46 MB | [Code](./0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java) |
