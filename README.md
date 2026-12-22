@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **130** | 102 | 24 | 4 |
+| **131** | 102 | 25 | 4 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -120,6 +120,7 @@ DSA LeetCode Solutions
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | java | 1 ms | 42.5 MB | [Code](./1768-merge-strings-alternately/1768-merge-strings-alternately.java) |
 | 1784 | [Check if Binary String Has at Most One Segment of Ones](https://leetcode.com/problems/check-if-binary-string-has-at-most-one-segment-of-ones/) | Easy | java | 0 ms | 41.9 MB | [Code](./1784-check-if-binary-string-has-at-most-one-segment-of-ones/1784-check-if-binary-string-has-at-most-one-segment-of-ones.java) |
 | 1790 | [Check if One String Swap Can Make Strings Equal](https://leetcode.com/problems/check-if-one-string-swap-can-make-strings-equal/) | Easy | java | 0 ms | 42.4 MB | [Code](./1790-check-if-one-string-swap-can-make-strings-equal/1790-check-if-one-string-swap-can-make-strings-equal.java) |
+| 1823 | [Find the Winner of the Circular Game](https://leetcode.com/problems/find-the-winner-of-the-circular-game/) | Medium | java | 0 ms | 41.5 MB | [Code](./1823-find-the-winner-of-the-circular-game/1823-find-the-winner-of-the-circular-game.java) |
 | 1832 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram/) | Easy | java | 2 ms | 42.4 MB | [Code](./1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.java) |
 | 1859 | [Sorting the Sentence](https://leetcode.com/problems/sorting-the-sentence/) | Easy | java | 0 ms | 42 MB | [Code](./1859-sorting-the-sentence/1859-sorting-the-sentence.java) |
 | 1886 | [Determine Whether Matrix Can Be Obtained By Rotation](https://leetcode.com/problems/determine-whether-matrix-can-be-obtained-by-rotation/) | Easy | java | 0 ms | 43.2 MB | [Code](./1886-determine-whether-matrix-can-be-obtained-by-rotation/1886-determine-whether-matrix-can-be-obtained-by-rotation.java) |
