@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **131** | 102 | 25 | 4 |
+| **136** | 103 | 27 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -140,5 +140,10 @@ DSA LeetCode Solutions
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | java | 1 ms | 42.6 MB | [Code](./3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java) |
 | 3978 | [Unique Middle Element](https://leetcode.com/problems/unique-middle-element/) | Easy | java | 1 ms | 46.2 MB | [Code](./3978-unique-middle-element/3978-unique-middle-element.java) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | Easy | java | 5 ms | 45.9 MB | [Code](./4097-minimum-value-of-merged-integers/4097-minimum-value-of-merged-integers.java) |
+| 4144 | [Sum of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | Easy | java | 3 ms | 47.9 MB | [Code](./4144-sum-of-subarray-extremum-ratios-i/4144-sum-of-subarray-extremum-ratios-i.java) |
+| 4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) | Medium | java | 50 ms | 214.2 MB | [Code](./4145-count-subarrays-with-exactly-two-equal-endpoints/4145-count-subarrays-with-exactly-two-equal-endpoints.java) |
+| 4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | Hard | java | 119 ms | 91.1 MB | [Code](./4147-sum-of-subarray-extremum-ratios-ii/4147-sum-of-subarray-extremum-ratios-ii.java) |
 | 4148 | [Total Character Score](https://leetcode.com/problems/total-character-score/) | Easy | java | 2 ms | 45.8 MB | [Code](./4148-total-character-score/4148-total-character-score.java) |
+| 4149 | [Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | Medium | java | 3 ms | 130 MB | [Code](./4149-sum-of-subarray-extremum-ratios-iii/4149-sum-of-subarray-extremum-ratios-iii.java) |
+| 4151 | [Sum of Subarray Extremum Ratios IV](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iv/) | Hard | java | 378 ms | 85.5 MB | [Code](./4151-sum-of-subarray-extremum-ratios-iv/4151-sum-of-subarray-extremum-ratios-iv.java) |
 <!-- GITOLEETSYNC:END -->
