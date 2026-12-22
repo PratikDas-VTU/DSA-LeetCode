@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **128** | 100 | 24 | 4 |
+| **129** | 101 | 24 | 4 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -62,6 +62,7 @@ DSA LeetCode Solutions
 | 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | Easy | java | 0 ms | 41.5 MB | [Code](./0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | java | 7 ms | 46.7 MB | [Code](./0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java) |
 | 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Easy | java | 1 ms | 42.8 MB | [Code](./0389-find-the-difference/0389-find-the-difference.java) |
+| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | java | 2 ms | 42 MB | [Code](./0392-is-subsequence/0392-is-subsequence.java) |
 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard | java | 2 ms | 42.4 MB | [Code](./0410-split-array-largest-sum/0410-split-array-largest-sum.java) |
 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | Easy | java | 2 ms | 41.4 MB | [Code](./0441-arranging-coins/0441-arranging-coins.java) |
 | 442 | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Medium | java | 6 ms | 57.2 MB | [Code](./0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.java) |
