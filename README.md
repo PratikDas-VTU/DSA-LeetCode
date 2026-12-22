@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **137** | 104 | 27 | 6 |
+| **138** | 104 | 28 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -135,6 +135,7 @@ DSA LeetCode Solutions
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | java | 4 ms | 92.5 MB | [Code](./2256-minimum-average-difference/2256-minimum-average-difference.java) |
 | 2278 | [Percentage of Letter in String](https://leetcode.com/problems/percentage-of-letter-in-string/) | Easy | java | 0 ms | 42.2 MB | [Code](./2278-percentage-of-letter-in-string/2278-percentage-of-letter-in-string.java) |
 | 2299 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii/) | Easy | python3 | 0 ms | 19.3 MB | [Code](./2299-strong-password-checker-ii/2299-strong-password-checker-ii.py) |
+| 2486 | [Append Characters to String to Make Subsequence](https://leetcode.com/problems/append-characters-to-string-to-make-subsequence/) | Medium | java | 7 ms | 46.4 MB | [Code](./2486-append-characters-to-string-to-make-subsequence/2486-append-characters-to-string-to-make-subsequence.java) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | java | 8 ms | 46.6 MB | [Code](./2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.java) |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | java | 5 ms | 43.9 MB | [Code](./3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.java) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | java | 91 ms | 47.7 MB | [Code](./3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java) |
