@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **140** | 106 | 28 | 6 |
+| **141** | 107 | 28 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -31,6 +31,7 @@ DSA LeetCode Solutions
 | 69 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | java | 2 ms | 42.5 MB | [Code](./0069-sqrtx/0069-sqrtx.java) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | java | 3 ms | 43 MB | [Code](./0075-sort-colors/0075-sort-colors.java) |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | java | 4 ms | 43.6 MB | [Code](./0088-merge-sorted-array/0088-merge-sorted-array.java) |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | java | 2 ms | 94 MB | [Code](./0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | java | 4 ms | 43.9 MB | [Code](./0125-valid-palindrome/0125-valid-palindrome.java) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | java | 1 ms | 46.5 MB | [Code](./0136-single-number/0136-single-number.java) |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | java | 6 ms | 46 MB | [Code](./0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java) |
