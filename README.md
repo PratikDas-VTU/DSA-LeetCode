@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **143** | 109 | 28 | 6 |
+| **144** | 109 | 29 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -60,6 +60,7 @@ DSA LeetCode Solutions
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | java | 17 ms | 47.2 MB | [Code](./0347-top-k-frequent-elements/0347-top-k-frequent-elements.java) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | java | 4 ms | 44 MB | [Code](./0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java) |
 | 350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | java | 6 ms | 44.2 MB | [Code](./0350-intersection-of-two-arrays-ii/0350-intersection-of-two-arrays-ii.java) |
+| 365 | [Water and Jug Problem](https://leetcode.com/problems/water-and-jug-problem/) | Medium | java | 0 ms | 41.6 MB | [Code](./0365-water-and-jug-problem/0365-water-and-jug-problem.java) |
 | 367 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | java | 0 ms | 41.7 MB | [Code](./0367-valid-perfect-square/0367-valid-perfect-square.java) |
 | 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | Easy | java | 0 ms | 41.5 MB | [Code](./0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | java | 7 ms | 46.7 MB | [Code](./0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java) |
