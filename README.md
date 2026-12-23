@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **141** | 107 | 28 | 6 |
+| **142** | 108 | 28 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -138,6 +138,7 @@ DSA LeetCode Solutions
 | 2278 | [Percentage of Letter in String](https://leetcode.com/problems/percentage-of-letter-in-string/) | Easy | java | 0 ms | 42.2 MB | [Code](./2278-percentage-of-letter-in-string/2278-percentage-of-letter-in-string.java) |
 | 2299 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii/) | Easy | python3 | 0 ms | 19.3 MB | [Code](./2299-strong-password-checker-ii/2299-strong-password-checker-ii.py) |
 | 2486 | [Append Characters to String to Make Subsequence](https://leetcode.com/problems/append-characters-to-string-to-make-subsequence/) | Medium | java | 7 ms | 46.4 MB | [Code](./2486-append-characters-to-string-to-make-subsequence/2486-append-characters-to-string-to-make-subsequence.java) |
+| 2678 | [Number of Senior Citizens](https://leetcode.com/problems/number-of-senior-citizens/) | Easy | java | 1 ms | 43.4 MB | [Code](./2678-number-of-senior-citizens/2678-number-of-senior-citizens.java) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | java | 8 ms | 46.6 MB | [Code](./2913-subarrays-distinct-element-sum-of-squares-i/2913-subarrays-distinct-element-sum-of-squares-i.java) |
 | 3110 | [Score of a String](https://leetcode.com/problems/score-of-a-string/) | Easy | java | 1 ms | 43 MB | [Code](./3110-score-of-a-string/3110-score-of-a-string.java) |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | java | 5 ms | 43.9 MB | [Code](./3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.java) |
