@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **142** | 108 | 28 | 6 |
+| **143** | 109 | 28 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -103,6 +103,7 @@ DSA LeetCode Solutions
 | 1380 | [Lucky Numbers in a Matrix](https://leetcode.com/problems/lucky-numbers-in-a-matrix/) | Easy | java | 2 ms | 46.6 MB | [Code](./1380-lucky-numbers-in-a-matrix/1380-lucky-numbers-in-a-matrix.java) |
 | 1385 | [Find the Distance Value Between Two Arrays](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) | Easy | java | 2 ms | 45.8 MB | [Code](./1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.java) |
 | 1389 | [Create Target Array in the Given Order](https://leetcode.com/problems/create-target-array-in-the-given-order/) | Easy | java | 0 ms | 42.8 MB | [Code](./1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.java) |
+| 1408 | [String Matching in an Array](https://leetcode.com/problems/string-matching-in-an-array/) | Easy | java | 2 ms | 43.3 MB | [Code](./1408-string-matching-in-an-array/1408-string-matching-in-an-array.java) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | java | 1 ms | 44 MB | [Code](./1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.java) |
 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | Easy | java | 1 ms | 44.1 MB | [Code](./1464-maximum-product-of-two-elements-in-an-array/1464-maximum-product-of-two-elements-in-an-array.java) |
 | 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | java | 0 ms | 46.8 MB | [Code](./1470-shuffle-the-array/1470-shuffle-the-array.java) |
