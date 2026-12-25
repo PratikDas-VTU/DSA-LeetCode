@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **146** | 111 | 29 | 6 |
+| **147** | 112 | 29 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -57,6 +57,7 @@ DSA LeetCode Solutions
 | 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | java | 13 ms | 41.7 MB | [Code](./0278-first-bad-version/0278-first-bad-version.java) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | java | 2 ms | 47.7 MB | [Code](./0283-move-zeroes/0283-move-zeroes.java) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | java | 6 ms | 82.3 MB | [Code](./0287-find-the-duplicate-number/0287-find-the-duplicate-number.java) |
+| 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy | java | 0 ms | 41.3 MB | [Code](./0292-nim-game/0292-nim-game.java) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | java | 24 ms | 45.4 MB | [Code](./0326-power-of-three/0326-power-of-three.java) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | java | 1 ms | 47.6 MB | [Code](./0344-reverse-string/0344-reverse-string.java) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | java | 17 ms | 47.2 MB | [Code](./0347-top-k-frequent-elements/0347-top-k-frequent-elements.java) |
