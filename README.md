@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **148** | 112 | 30 | 6 |
+| **149** | 113 | 30 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -149,6 +149,7 @@ DSA LeetCode Solutions
 | 3110 | [Score of a String](https://leetcode.com/problems/score-of-a-string/) | Easy | java | 1 ms | 43 MB | [Code](./3110-score-of-a-string/3110-score-of-a-string.java) |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | java | 5 ms | 43.9 MB | [Code](./3545-minimum-deletions-for-at-most-k-distinct-characters/3545-minimum-deletions-for-at-most-k-distinct-characters.java) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | java | 91 ms | 47.7 MB | [Code](./3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.java) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | java | 8 ms | 46 MB | [Code](./3842-toggle-light-bulbs/3842-toggle-light-bulbs.java) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | java | 1 ms | 42.6 MB | [Code](./3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java) |
 | 3978 | [Unique Middle Element](https://leetcode.com/problems/unique-middle-element/) | Easy | java | 1 ms | 46.2 MB | [Code](./3978-unique-middle-element/3978-unique-middle-element.java) |
 | 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | Easy | java | 5 ms | 45.9 MB | [Code](./4097-minimum-value-of-merged-integers/4097-minimum-value-of-merged-integers.java) |
