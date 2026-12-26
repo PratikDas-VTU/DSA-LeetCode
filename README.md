@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **149** | 113 | 30 | 6 |
+| **150** | 113 | 31 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -25,6 +25,7 @@ DSA LeetCode Solutions
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | java | 0 ms | 43.3 MB | [Code](./0048-rotate-image/0048-rotate-image.java) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | java | 7 ms | 49.1 MB | [Code](./0049-group-anagrams/0049-group-anagrams.java) |
 | 50 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | Medium | java | 0 ms | 47.9 MB | [Code](./0050-powx-n/0050-powx-n.java) |
+| 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | java | 1 ms | 79.9 MB | [Code](./0053-maximum-subarray/0053-maximum-subarray.java) |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | java | 0 ms | 42.4 MB | [Code](./0054-spiral-matrix/0054-spiral-matrix.java) |
 | 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | java | 0 ms | 42.4 MB | [Code](./0058-length-of-last-word/0058-length-of-last-word.java) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | java | 0 ms | 42.9 MB | [Code](./0066-plus-one/0066-plus-one.java) |
