@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **151** | 114 | 31 | 6 |
+| **152** | 114 | 32 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -161,4 +161,5 @@ DSA LeetCode Solutions
 | 4149 | [Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | Medium | java | 3 ms | 130 MB | [Code](./4149-sum-of-subarray-extremum-ratios-iii/4149-sum-of-subarray-extremum-ratios-iii.java) |
 | 4151 | [Sum of Subarray Extremum Ratios IV](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iv/) | Hard | java | 378 ms | 85.5 MB | [Code](./4151-sum-of-subarray-extremum-ratios-iv/4151-sum-of-subarray-extremum-ratios-iv.java) |
 | 4153 | [Maximum Reachable Level](https://leetcode.com/problems/maximum-reachable-level/) | Easy | java | 1 ms | 42.2 MB | [Code](./4153-maximum-reachable-level/4153-maximum-reachable-level.java) |
+| 4154 | [Permutation Difference Between Two Strings II](https://leetcode.com/problems/permutation-difference-between-two-strings-ii/) | Medium | java | 60 ms | 155.4 MB | [Code](./4154-permutation-difference-between-two-strings-ii/4154-permutation-difference-between-two-strings-ii.java) |
 <!-- GITOLEETSYNC:END -->
