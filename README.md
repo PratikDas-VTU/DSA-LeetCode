@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **152** | 114 | 32 | 6 |
+| **153** | 114 | 33 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -48,6 +48,7 @@ DSA LeetCode Solutions
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | java | 1 ms | 43.4 MB | [Code](./0199-binary-tree-right-side-view/0199-binary-tree-right-side-view.java) |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | java | 1 ms | 42 MB | [Code](./0202-happy-number/0202-happy-number.java) |
 | 204 | [Count Primes](https://leetcode.com/problems/count-primes/) | Medium | java | 125 ms | 50.7 MB | [Code](./0204-count-primes/0204-count-primes.java) |
+| 209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | Medium | java | 2 ms | 68.7 MB | [Code](./0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | java | 25 ms | 80.9 MB | [Code](./0217-contains-duplicate/0217-contains-duplicate.java) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | java | 30 ms | 124.5 MB | [Code](./0219-contains-duplicate-ii/0219-contains-duplicate-ii.java) |
 | 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | Hard | java | 139 ms | 111.6 MB | [Code](./0220-contains-duplicate-iii/0220-contains-duplicate-iii.java) |
