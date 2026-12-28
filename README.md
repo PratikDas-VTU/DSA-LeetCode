@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **153** | 114 | 33 | 6 |
+| **154** | 114 | 34 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -35,6 +35,7 @@ DSA LeetCode Solutions
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | java | 1 ms | 43.2 MB | [Code](./0118-pascals-triangle/0118-pascals-triangle.java) |
 | 119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | java | 1 ms | 42.3 MB | [Code](./0119-pascals-triangle-ii/0119-pascals-triangle-ii.java) |
 | 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | java | 2 ms | 94 MB | [Code](./0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java) |
+| 122 | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | Medium | java | 0 ms | 45.8 MB | [Code](./0122-best-time-to-buy-and-sell-stock-ii/0122-best-time-to-buy-and-sell-stock-ii.java) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | java | 4 ms | 43.9 MB | [Code](./0125-valid-palindrome/0125-valid-palindrome.java) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | java | 1 ms | 46.5 MB | [Code](./0136-single-number/0136-single-number.java) |
 | 142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | Medium | java | 6 ms | 46 MB | [Code](./0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.java) |
