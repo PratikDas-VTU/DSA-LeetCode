@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **156** | 114 | 36 | 6 |
+| **157** | 114 | 37 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -54,6 +54,7 @@ DSA LeetCode Solutions
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | java | 25 ms | 80.9 MB | [Code](./0217-contains-duplicate/0217-contains-duplicate.java) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | Easy | java | 30 ms | 124.5 MB | [Code](./0219-contains-duplicate-ii/0219-contains-duplicate-ii.java) |
 | 220 | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | Hard | java | 139 ms | 111.6 MB | [Code](./0220-contains-duplicate-iii/0220-contains-duplicate-iii.java) |
+| 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | java | 15 ms | 52.9 MB | [Code](./0229-majority-element-ii/0229-majority-element-ii.java) |
 | 231 | [Power of Two](https://leetcode.com/problems/power-of-two/) | Easy | java | 1 ms | 42.2 MB | [Code](./0231-power-of-two/0231-power-of-two.java) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | java | 4 ms | 43.6 MB | [Code](./0242-valid-anagram/0242-valid-anagram.java) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | java | 2 ms | 42 MB | [Code](./0258-add-digits/0258-add-digits.java) |
