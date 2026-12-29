@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **155** | 114 | 35 | 6 |
+| **156** | 114 | 36 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -15,6 +15,7 @@ DSA LeetCode Solutions
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | java | 5 ms | 46.2 MB | [Code](./0009-palindrome-number/0009-palindrome-number.java) |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | java | 6 ms | 46.3 MB | [Code](./0013-roman-to-integer/0013-roman-to-integer.java) |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | java | 1 ms | 42.5 MB | [Code](./0014-longest-common-prefix/0014-longest-common-prefix.java) |
+| 19 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | java | 0 ms | 42.7 MB | [Code](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java) |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | python3 | 0 ms | 19.3 MB | [Code](./0020-valid-parentheses/0020-valid-parentheses.py) |
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | java | 1 ms | 45.8 MB | [Code](./0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) |
 | 28 | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | Easy | java | 0 ms | 42.5 MB | [Code](./0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java) |
@@ -72,7 +73,7 @@ DSA LeetCode Solutions
 | 374 | [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) | Easy | java | 0 ms | 41.5 MB | [Code](./0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | java | 7 ms | 46.7 MB | [Code](./0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.java) |
 | 389 | [Find the Difference](https://leetcode.com/problems/find-the-difference/) | Easy | java | 1 ms | 42.8 MB | [Code](./0389-find-the-difference/0389-find-the-difference.java) |
-| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | java | 2 ms | 42 MB | [Code](./0392-is-subsequence/0392-is-subsequence.java) |
+| 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | java | 2 ms | 41.8 MB | [Code](./0392-is-subsequence/0392-is-subsequence.java) |
 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | Hard | java | 2 ms | 42.4 MB | [Code](./0410-split-array-largest-sum/0410-split-array-largest-sum.java) |
 | 441 | [Arranging Coins](https://leetcode.com/problems/arranging-coins/) | Easy | java | 2 ms | 41.4 MB | [Code](./0441-arranging-coins/0441-arranging-coins.java) |
 | 442 | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Medium | java | 6 ms | 57.2 MB | [Code](./0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.java) |
