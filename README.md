@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **157** | 114 | 37 | 6 |
+| **158** | 114 | 38 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -65,6 +65,7 @@ DSA LeetCode Solutions
 | 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy | java | 0 ms | 41.3 MB | [Code](./0292-nim-game/0292-nim-game.java) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | java | 0 ms | 41.6 MB | [Code](./0319-bulb-switcher/0319-bulb-switcher.java) |
 | 326 | [Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | java | 24 ms | 45.4 MB | [Code](./0326-power-of-three/0326-power-of-three.java) |
+| 334 | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Medium | java | 2 ms | 122.3 MB | [Code](./0334-increasing-triplet-subsequence/0334-increasing-triplet-subsequence.java) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | Easy | java | 1 ms | 47.6 MB | [Code](./0344-reverse-string/0344-reverse-string.java) |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/) | Medium | java | 17 ms | 47.2 MB | [Code](./0347-top-k-frequent-elements/0347-top-k-frequent-elements.java) |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | java | 4 ms | 44 MB | [Code](./0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.java) |
