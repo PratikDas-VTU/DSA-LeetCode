@@ -6,7 +6,7 @@ DSA LeetCode Solutions
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **158** | 114 | 38 | 6 |
+| **159** | 114 | 39 | 6 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -91,6 +91,7 @@ DSA LeetCode Solutions
 | 657 | [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) | Easy | java | 6 ms | 44.9 MB | [Code](./0657-robot-return-to-origin/0657-robot-return-to-origin.java) |
 | 680 | [Valid Palindrome II](https://leetcode.com/problems/valid-palindrome-ii/) | Easy | java | 4 ms | 47.2 MB | [Code](./0680-valid-palindrome-ii/0680-valid-palindrome-ii.java) |
 | 704 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | java | 0 ms | 47.7 MB | [Code](./0704-binary-search/0704-binary-search.java) |
+| 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | Medium | java | 7 ms | 46.7 MB | [Code](./0707-design-linked-list/0707-design-linked-list.java) |
 | 709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | Easy | java | 0 ms | 41.4 MB | [Code](./0709-to-lower-case/0709-to-lower-case.java) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | java | 1 ms | 47 MB | [Code](./0724-find-pivot-index/0724-find-pivot-index.java) |
 | 744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Easy | java | 0 ms | 45.7 MB | [Code](./0744-find-smallest-letter-greater-than-target/0744-find-smallest-letter-greater-than-target.java) |
