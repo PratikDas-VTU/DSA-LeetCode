@@ -1,7 +1,14 @@
 # [278. First Bad Version](https://leetcode.com/problems/first-bad-version/)
 
 **Difficulty:** Easy  
+**Acceptance Rate:** 48.5%  
 **Topics:** `Binary Search` · `Interactive`
+
+### Solution Performance
+
+| Language | Runtime | Memory | Testcases | Solved | Submission |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Java | 13 ms (Beats 99.88%) | 41.6 MB (Beats 52.66%) | 24/24 | 2027-01-01 | [View](https://leetcode.com/submissions/detail/2229549084/) |
 
 ---
 
@@ -33,3 +40,9 @@ Output: 1
 **Constraints:**
 
 - `1 <= bad <= n <= 2^31 - 1`
+
+### Similar Problems
+
+- [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) (Medium)
+- [Search Insert Position](https://leetcode.com/problems/search-insert-position/) (Easy)
+- [Guess Number Higher or Lower](https://leetcode.com/problems/guess-number-higher-or-lower/) (Easy)

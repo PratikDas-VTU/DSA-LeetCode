@@ -59,7 +59,7 @@ DSA LeetCode Solutions
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | java | 4 ms | 43.6 MB | [Code](./0242-valid-anagram/0242-valid-anagram.java) |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits/) | Easy | java | 2 ms | 42 MB | [Code](./0258-add-digits/0258-add-digits.java) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | java | 1 ms | 46.8 MB | [Code](./0268-missing-number/0268-missing-number.java) |
-| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | java | 13 ms | 41.7 MB | [Code](./0278-first-bad-version/0278-first-bad-version.java) |
+| 278 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | java | 13 ms | 41.6 MB | [Code](./0278-first-bad-version/0278-first-bad-version.java) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | java | 2 ms | 47.7 MB | [Code](./0283-move-zeroes/0283-move-zeroes.java) |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | Medium | java | 6 ms | 82.3 MB | [Code](./0287-find-the-duplicate-number/0287-find-the-duplicate-number.java) |
 | 292 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy | java | 0 ms | 41.3 MB | [Code](./0292-nim-game/0292-nim-game.java) |
